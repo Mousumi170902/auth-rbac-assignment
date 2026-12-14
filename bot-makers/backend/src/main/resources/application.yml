@@ -4,9 +4,9 @@ spring:
 
   datasource:
     url: jdbc:mysql://localhost:3307/auth_rbac_db
-    username: root
-    # FIX: Change this to your actual MySQL password
-    password: Mousumi121
+    username: ${DB_USERNAME:root}
+    # Set DB_PASSWORD in your environment (never commit real passwords)
+    password: ${DB_PASSWORD:}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -25,7 +25,7 @@ server:
 
 app:
   jwt:
-    secret: MySecretKeyForAuthenticationSystemThatMustBeAtLeast256BitsLongForHS256Algorithm
+    secret: ${JWT_SECRET:MySecretKeyForAuthenticationSystemThatMustBeAtLeast256BitsLongForHS256Algorithm}
     expiration: 86400000
 
 logging:
