@@ -1,3 +1,5 @@
+<img src=".github/banner.svg" alt="Auth & RBAC: JWT login with role-based access control" width="100%"/>
+
 # Auth & RBAC – JWT Authentication with Role-Based Access
 
 A full-stack login system with role-based access control (RBAC). Users register and log in, receive a JWT, and see only the content their role allows.
